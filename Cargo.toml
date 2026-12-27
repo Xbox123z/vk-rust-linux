@@ -1,0 +1,20 @@
+[package]
+name = "vk-rust-linux"
+version = "0.8.0"
+edition = "2021"
+description = "VK (vk.ru) Linux native client in Rust, official OAuth + api.vk.ru"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", features = ["tls", "json"] }
+url = "2"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=VK Rust Linux
+Name[zh_CN]=VK 客户端 (Rust)
+Comment=VK (vk.ru) Linux native client, official OAuth + API
+Exec=vk-rust-linux
+Icon=vk-rust-linux
+Terminal=false
+Categories=Network;Chat;InstantMessaging;
+Keywords=VK;vk.ru;social;
+StartupWMClass=VK Rust Linux
